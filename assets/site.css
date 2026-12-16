@@ -1,0 +1,144 @@
+@font-face{font-family:"Amiri Quran";src:url("AmiriQuran.ttf") format("truetype");font-display:swap}
+:root{
+  color-scheme:dark;
+  /* Shared with Faliq: first light. Aubergine sky, rose horizon. */
+  --aubergine:#2a1630;--plum:#4a2440;--rose:#e58b7b;--peach:#f7d9c4;--amber:#f4be7e;
+  --ink:#fff6f0;--soft:rgba(255,246,240,.74);--faint:rgba(255,246,240,.47);
+  --card:rgba(255,246,240,.065);--line:rgba(255,246,240,.12);
+  --sans:-apple-system,BlinkMacSystemFont,"SF Arabic","Segoe UI","Geeza Pro","Noto Sans Arabic","Noto Naskh Arabic",Tahoma,sans-serif;
+  --quran:"Amiri Quran","Geeza Pro","Noto Naskh Arabic",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--aubergine);color:var(--ink);font:17px/1.85 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--rose)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+
+/* The sky and the road: dusk above, a road running to the horizon below. */
+.sky{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,var(--aubergine) 0%,var(--aubergine) 40%,var(--plum) 78%,#6b3050 100%)}
+.sky::after{content:"";position:absolute;left:50%;bottom:-40vmax;width:120vmax;height:80vmax;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(229,139,123,.42) 0%,rgba(229,139,123,.12) 45%,transparent 72%)}
+
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.narrow{max-width:44rem}
+
+header.top{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(42,22,48,.6);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:3.6rem;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none}
+.brand img{width:2rem;height:2rem;border-radius:.5rem}
+.brand span{font-family:var(--quran);font-size:1.55rem;line-height:1.5;color:var(--rose)}
+header.top nav{display:flex;gap:1.1rem;font-size:.95rem}
+header.top nav a{color:var(--soft);text-decoration:none;white-space:nowrap}
+header.top nav a:hover{color:var(--ink)}
+
+/* Hero */
+.hero{padding:4rem 0 2.5rem}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero .wrap>*,.grid>*,.steps>*{min-width:0}
+.kicker{color:var(--rose);font-size:.95rem;margin:0 0 .4rem}
+h1{font-family:var(--quran);font-weight:400;font-size:clamp(5rem,12vw,8.5rem);line-height:1.8;margin:-.25em 0 .1em;color:var(--rose);text-shadow:0 0 60px rgba(229,139,123,.35)}
+.lead{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.6;font-weight:600;margin:.2rem 0 1rem;text-wrap:balance}
+.sub{color:var(--soft);max-width:34rem;margin:0 0 1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:.55rem;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem}
+.pill.rose{background:linear-gradient(180deg,#f2ab9c,var(--rose));color:var(--aubergine);box-shadow:0 10px 40px -12px rgba(229,139,123,.7)}
+.pill.ghost{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.pill small{font-weight:500;opacity:.75}
+.trynote{color:var(--faint);font-size:.85rem;margin:.9rem 0 0}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;padding:0;list-style:none;color:var(--soft);font-size:.9rem}
+.badges li{border:1px solid var(--line);border-radius:999px;padding:.15rem .8rem;background:rgba(255,246,240,.04)}
+
+/* A car display showing the Android Auto screen (drawn in HTML, not a photo). */
+.dash{position:relative;padding:1.1rem;border-radius:2rem;background:linear-gradient(170deg,#3b2140,#160b19);box-shadow:0 50px 100px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,246,240,.12) inset}
+.screen{border-radius:1.2rem;background:#0f0a12;overflow:hidden;display:grid;grid-template-columns:4.2rem 1fr;min-height:19rem;font-size:.95rem}
+.rail{background:#18111b;display:flex;flex-direction:column;align-items:center;gap:1.1rem;padding:1rem 0;color:var(--faint);font-size:.7rem}
+.rail b{display:block;width:1.7rem;height:1.7rem;border-radius:50%;background:rgba(255,246,240,.12)}
+.rail b.on{background:var(--rose)}
+.list{padding:.9rem 1.1rem}
+.tabs{display:flex;gap:1rem;color:var(--faint);font-size:.85rem;margin-bottom:.5rem}
+.tabs .on{color:var(--ink);border-bottom:2px solid var(--rose);padding-bottom:.15rem}
+.row{display:flex;justify-content:space-between;align-items:center;padding:.62rem 0;border-bottom:1px solid rgba(255,246,240,.07)}
+.row:last-child{border-bottom:0}
+.row strong{display:block;font-weight:600;line-height:1.5}
+.row span{color:var(--faint);font-size:.8rem;line-height:1.4}
+.row i{font-style:normal;color:var(--rose);font-size:1.2rem}
+.nowbar{display:flex;align-items:center;gap:.8rem;margin-top:.8rem;padding:.7rem .9rem;border-radius:1rem;background:rgba(229,139,123,.12);border:1px solid rgba(229,139,123,.3)}
+.nowbar .t{flex:1;min-width:0}
+.nowbar .t strong{display:block;line-height:1.4}
+.nowbar .t span{color:var(--soft);font-size:.8rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.05rem .6rem;font-size:.8rem;color:var(--peach);white-space:nowrap}
+
+section{padding:4rem 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.4;margin:0 0 .7rem;text-wrap:balance}
+h2 em{font-style:normal;color:var(--rose)}
+.intro{color:var(--soft);max-width:40rem;margin:0 0 2.2rem}
+.center{text-align:center}
+.center .intro{margin-inline:auto}
+
+/* Verse */
+.versebox{background:linear-gradient(180deg,rgba(255,246,240,.085),rgba(255,246,240,.03));border:1px solid var(--line);border-radius:2rem;padding:2.2rem 1.6rem 1.6rem;text-align:center;max-width:52rem;margin:0 auto}
+.verse{font-family:var(--quran);font-size:clamp(1.6rem,4.2vw,2.6rem);line-height:2.3;margin:0;color:var(--peach)}
+.verse mark{background:none;color:var(--rose);text-shadow:0 0 24px rgba(229,139,123,.55)}
+.verse.small{font-size:clamp(1.3rem,3vw,1.8rem);line-height:2.2;color:var(--ink)}
+.ref{color:var(--faint);font-size:.95rem;margin:.4rem 0 0}
+.gloss{color:var(--soft);max-width:38rem;margin:1rem auto 0;font-size:.98rem}
+.also{margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+
+/* Features */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.3rem 1.2rem}
+.card .ic{font-size:1.5rem;line-height:1;margin-bottom:.6rem;color:var(--rose)}
+.card h3{margin:0 0 .3rem;font-size:1.1rem;line-height:1.5}
+.card p{margin:0;color:var(--soft);font-size:.95rem;line-height:1.75}
+.card q{color:var(--peach);quotes:"«" "»"}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.4rem}
+.step .n{font-family:var(--quran);color:var(--rose);font-size:2rem;line-height:1.2}
+.step h3{margin:.2rem 0 .3rem;font-size:1.15rem}
+.step p{margin:0;color:var(--soft);font-size:.95rem}
+
+/* Reciters */
+.reciters{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;padding:0;margin:0;list-style:none}
+.reciters li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.45rem 1.1rem;font-weight:600}
+.reciters li small{color:var(--faint);font-weight:500;margin-inline-start:.4rem}
+
+/* Safety and privacy */
+.note{background:rgba(244,190,126,.08);border:1px solid rgba(244,190,126,.28);border-radius:1.4rem;padding:1.4rem 1.5rem;max-width:52rem;margin:0 auto}
+.note h2{font-size:1.5rem}
+.note p,.note li{color:var(--soft)}
+.note ul{margin:.4rem 0 0;padding-inline-start:1.2rem}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:.9rem 0}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:inline-end;color:var(--rose);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);margin:.5rem 0 0}
+
+/* Legal pages */
+.doc{padding:3rem 0 4rem}
+.doc h1{font-family:var(--sans);font-size:2rem;line-height:1.4;font-weight:800;color:var(--ink);text-shadow:none;margin:0 0 .4rem}
+.doc h2{font-size:1.3rem;margin:2rem 0 .4rem}
+.doc p,.doc li{color:var(--soft)}
+.doc .updated{color:var(--faint);font-size:.9rem}
+
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--faint);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+footer a{color:var(--soft)}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:2.2rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  header.top nav .hide{display:none}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .screen{grid-template-columns:3rem 1fr;font-size:.88rem}
+  h1{font-size:4.6rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
