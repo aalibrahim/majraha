@@ -1,0 +1,50 @@
+# Majraha (مجراها)
+
+> A free Quran app for the car, on CarPlay and Android Auto. It continues from the verse where you stopped, with eight reciters, speeds up to 2×, no ads and no account.
+
+Majraha is a free app for listening to the Quran, designed first for the car. It appears on the car's screen through CarPlay or Android Auto, and continues from the verse where you stopped. In testing now, and coming to the App Store and Google Play.
+
+## The Quran on CarPlay
+
+Majraha is a free Quran app for iPhone that works on Apple CarPlay. You choose the surah or verse, the reciter and the speed on the car's screen, and on the next drive it continues from the verse where you stopped. There are no ads and no account.
+
+- Price: Free, with no ads or subscription
+- What you need: An iPhone with iOS 17 or later and a car with CarPlay
+- Reciters: Abdul Rahman Al-Sudais, Mishary Alafasy, Maher Al-Muaiqly, Saad Al-Ghamdi, Yasser Al-Dosari, Mahmoud Khalil Al-Husary, Ali Jaber and Ahmad Al-Nufais
+- Reading: Hafs from Asim
+- Speeds: 1×, 1.25×, 1.5×, 1.75× and 2×
+- Languages: Arabic and English
+- Availability: In testing on TestFlight, and coming to the App Store
+
+## The Quran on Android Auto
+
+Majraha is a free Quran app for Android phones, designed for the Android Auto screen. You choose a surah or verse on the screen or by voice, change the reciter and speed, and continue from the verse where you stopped. There are no ads and no account.
+
+- Price: Free, with no ads or subscription
+- What you need: A phone with Android 11 or later and a car with Android Auto
+- Reciters: Abdul Rahman Al-Sudais, Mishary Alafasy, Maher Al-Muaiqly, Saad Al-Ghamdi, Yasser Al-Dosari, Mahmoud Khalil Al-Husary, Ali Jaber and Ahmad Al-Nufais
+- Reading: Hafs from Asim
+- Speeds: 1×, 1.25×, 1.5×, 1.75× and 2×
+- Languages: Arabic and English
+- Availability: In testing by invitation, and coming to Google Play
+
+## Questions
+
+- Is it free? Yes. There are no ads, subscriptions or accounts.
+- What do I need to use it in the car? A car with CarPlay and an iPhone with iOS 17 or later, or a car with Android Auto and a phone with Android 11 or later. Without either, it plays over Bluetooth like any audio app.
+- When can I get it? It is in testing now. The App Store and Google Play come after that. On iPhone, you can ask to join the test through TestFlight.
+- Does it work offline? Recitations stream from the internet. What you heard recently is kept on your phone for a while, so you can usually hear it again without a connection.
+- What does it know about me? Nothing reaches us. Your settings, history and favorites are on your phone.
+- Where do the recitations come from? The mp3quran.net library.
+
+## Pages
+
+- [Majraha: Quran app for CarPlay and Android Auto](https://aalibrahim.github.io/majraha/en/)
+- [مجراها: تطبيق القرآن للسيارة على CarPlay وAndroid Auto](https://aalibrahim.github.io/majraha/)
+- [Quran on CarPlay: a free app for the car | Majraha](https://aalibrahim.github.io/majraha/en/quran-carplay.html)
+- [القرآن على CarPlay: تطبيق مجّاني للسيارة | مجراها](https://aalibrahim.github.io/majraha/quran-carplay.html)
+- [Quran on Android Auto: a free app for the car | Majraha](https://aalibrahim.github.io/majraha/en/quran-android-auto.html)
+- [القرآن على Android Auto: تطبيق مجّاني للسيارة | مجراها](https://aalibrahim.github.io/majraha/quran-android-auto.html)
+- [Support](https://aalibrahim.github.io/majraha/en/support.html)
+- [Privacy policy](https://aalibrahim.github.io/majraha/en/privacy.html)
+- [Join the iPhone test on TestFlight](https://testflight.apple.com/join/GUtk2xqv)

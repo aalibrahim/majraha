@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aalibrahim.github.io/majraha/</loc></url>
-  <url><loc>https://aalibrahim.github.io/majraha/en/</loc></url>
-  <url><loc>https://aalibrahim.github.io/majraha/privacy.html</loc></url>
-  <url><loc>https://aalibrahim.github.io/majraha/en/privacy.html</loc></url>
-  <url><loc>https://aalibrahim.github.io/majraha/support.html</loc></url>
-  <url><loc>https://aalibrahim.github.io/majraha/en/support.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://aalibrahim.github.io/majraha/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/en/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/quran-carplay.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/quran-carplay.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/quran-carplay.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/en/quran-carplay.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/quran-carplay.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/quran-carplay.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/quran-android-auto.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/quran-android-auto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/quran-android-auto.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/en/quran-android-auto.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/quran-android-auto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/quran-android-auto.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/support.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/support.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/support.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/en/support.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/support.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/support.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/privacy.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/privacy.html"/></url>
+  <url><loc>https://aalibrahim.github.io/majraha/en/privacy.html</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://aalibrahim.github.io/majraha/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://aalibrahim.github.io/majraha/en/privacy.html"/></url>
 </urlset>
