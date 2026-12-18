@@ -1,0 +1,108 @@
+/* The home page: one voyage, from «مجراها» (setting out) to «مرساها» (coming to anchor), along one gold line. */
+@font-face{font-family:"Amiri Quran";src:url("AmiriQuran.ttf") format("truetype");font-display:swap}
+:root{
+  color-scheme:dark;
+  --night:#06141c;--deep:#0a1f2b;--teal:#15404f;--gold:#d8a64b;--light:#f3d898;--sand:#f2e6cc;--ink:#f3f0e8;--soft:rgba(243,240,232,.78);
+  --text:-apple-system,BlinkMacSystemFont,"SF Arabic","Segoe UI","Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif;
+  --display:"Amiri Quran","Noto Naskh Arabic","Geeza Pro",serif;--lead:1.75;
+}
+:lang(en){--display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--lead:1.2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:1.125rem/1.85 var(--text);-webkit-font-smoothing:antialiased;overflow-x:clip}
+:lang(en) body,body:lang(en){line-height:1.65}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--light)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--light);outline-offset:4px;border-radius:4px}
+h1,h2,p,ul,figure{margin:0}
+.skip{position:absolute;inset-inline-start:1rem;top:-4rem;background:var(--sand);color:var(--night);padding:.5rem 1rem;z-index:9}
+.skip:focus{top:1rem}
+
+.hero,.road,.arrive{overflow:hidden}
+.hero{position:relative;min-height:max(100svh,38rem);display:flex;flex-direction:column;isolation:isolate}
+.hero picture,.hero picture img,.arrive picture,.arrive picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+/* Each picture is turned so that its boat or road is on the side the text leaves free. */
+[dir=rtl] .hero picture,[dir=ltr] .road picture,[dir=ltr] .arrive picture{transform:scaleX(-1)}
+.hero picture{bottom:auto;height:130%}
+.hero img.scene{object-position:80% 50%}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--night));z-index:-1}
+.top{display:flex;justify-content:flex-end;gap:1.6rem;padding:1.4rem clamp(1.25rem,5vw,4.5rem);font-size:1rem}
+.top a{color:var(--sand);text-decoration:none;padding:.4rem 0}
+.top a:hover{text-decoration:underline;text-underline-offset:.35em}
+.hero .say{margin:0;padding:0 clamp(1.25rem,5vw,4.5rem) 34vh;max-width:46rem;margin-inline-end:auto}
+.hero h1 img{width:min(28rem,44vh,76vw);filter:drop-shadow(0 1.2rem 2.4rem rgba(2,9,14,.55))}
+.hero .line{font:400 clamp(1.8rem,3.6vw,2.9rem)/var(--lead) var(--display);color:var(--sand);margin-top:.5rem;text-wrap:balance}
+.hero .more{color:var(--ink);max-width:31rem;margin-top:.6rem;text-shadow:0 1px 1.2rem rgba(2,9,14,.8)}
+.hero .when{color:var(--light);margin-top:1.1rem;font-weight:600;text-shadow:0 1px 1.2rem rgba(2,9,14,.8)}
+
+main{position:relative}
+.course{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.course path{fill:none;stroke-linecap:round}
+.course .faint{stroke:rgba(216,166,75,.16);stroke-width:2}
+.course .glow{stroke:var(--gold);stroke-width:13;opacity:.16}
+.course .lit{stroke:url(#gold);stroke-width:3}
+.leg{position:relative;z-index:1;max-width:76rem;margin:0 auto;padding:clamp(5rem,12vw,10rem) clamp(1.25rem,5vw,3rem)}
+h2{font:400 clamp(2.1rem,4.6vw,3.6rem)/var(--lead) var(--display);color:var(--light);text-wrap:balance}
+.leg p{color:var(--soft);max-width:34rem;text-wrap:pretty}
+.leg h2+p{margin-top:.9rem}
+
+.verse{text-align:center;padding-top:clamp(3rem,7vw,6rem)}
+.verse blockquote{margin:0 auto;max-width:56rem;font:400 clamp(1.75rem,3.9vw,3.1rem)/2.35 "Amiri Quran",serif;color:var(--sand);text-wrap:balance}
+.verse p{margin:1.4rem auto 0}
+.verse cite{display:block;font-style:normal;color:var(--light);margin-top:.6rem}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(2.5rem,7vw,7rem)}
+.two.flip>:first-child{order:2}
+.shot{position:relative;width:min(100%,24rem);margin-inline:auto}
+.shot img{width:100%;border-radius:1.7rem;box-shadow:0 2.4rem 5rem rgba(0,4,8,.7),0 0 0 1px rgba(242,230,204,.18)}
+
+.road{position:relative;z-index:1;min-height:max(62rem,118vh);display:flex;align-items:flex-start;isolation:isolate;margin-block:clamp(2rem,6vw,5rem)}
+.road picture,.road picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.road picture{bottom:auto;top:24%;height:80%;-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}
+.road::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(6,20,28,0) 80%,var(--night))}
+.road .leg{width:100%;padding-block:clamp(4.5rem,9vw,7.5rem)}
+.road p{color:var(--ink);text-shadow:0 1px 1rem rgba(2,9,14,.9)}
+.road ul{list-style:none;padding:0;margin-top:1.4rem;max-width:34rem;display:grid;gap:.7rem}
+.road li{padding-inline-start:1.5rem;position:relative;text-shadow:0 1px 1rem rgba(2,9,14,.9)}
+.road li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:.8rem;height:2px;background:var(--gold)}
+
+.ask{display:grid;gap:.1rem;margin:2rem 0 0;padding:0;list-style:none}
+.ask li{font:400 clamp(1.6rem,3.4vw,2.7rem)/1.9 var(--display);color:var(--sand)}
+.ask li:nth-child(even){margin-inline-start:clamp(1rem,9vw,8rem)}
+.ask li:nth-child(3n){margin-inline-start:clamp(.4rem,4vw,3.5rem)}
+
+.names{text-align:center}
+.names p{margin-inline:auto}
+.names ul{list-style:none;padding:0;margin:2.2rem auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:.1rem clamp(1.6rem,4vw,3.6rem);max-width:60rem}
+.names li{font:400 clamp(1.5rem,3.1vw,2.35rem)/2.1 var(--display);color:var(--sand)}
+
+.faq{max-width:50rem}
+.faq details{border-top:1px solid rgba(242,230,204,.16);padding:.2rem 0}
+.faq details:last-of-type{border-bottom:1px solid rgba(242,230,204,.16)}
+.faq summary{cursor:pointer;padding:1rem 0;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin-top:.6rem;border-inline-end:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);transition:transform .2s}
+[dir=rtl] .faq summary::after{transform:rotate(-45deg)}
+.faq details[open] summary::after{transform:rotate(225deg)}
+[dir=rtl] .faq details[open] summary::after{transform:rotate(135deg)}
+.faq details p{max-width:none;padding-bottom:1.3rem}
+.faq h2{margin-bottom:1.4rem}
+
+.arrive{position:relative;z-index:1;min-height:min(46rem,86vh);display:flex;align-items:flex-end;isolation:isolate}
+.arrive::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--night),rgba(6,20,28,0) 34%)}
+.arrive div{width:100%;padding:3rem clamp(1.25rem,5vw,4.5rem) 2.2rem}
+.arrive .word{font:400 clamp(3.2rem,9vw,7rem)/1.9 "Amiri Quran",serif;color:var(--light)}
+.arrive p{color:var(--ink);max-width:30rem}
+.arrive nav{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:2.2rem;font-size:1rem}
+
+@media (max-width:760px){
+  .two{grid-template-columns:minmax(0,1fr)}
+  .two.flip>:first-child{order:0}
+  .shot{width:min(82%,20rem)}
+  .hero picture{height:138%}
+  .hero .say{padding-bottom:38vh}
+  .hero img.scene{object-position:50% 100%}
+  .road{min-height:58rem}
+  .road picture{top:22%;height:84%}
+  .arrive img{object-position:70% 50%}
+  .course .glow{stroke-width:9}
+}
