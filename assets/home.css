@@ -50,6 +50,11 @@ h2{font:400 clamp(2.1rem,4.6vw,3.6rem)/var(--lead) var(--display);color:var(--li
 .verse p{margin:1.4rem auto 0}
 .verse cite{display:block;font-style:normal;color:var(--light);margin-top:.6rem}
 
+/* The real player, on a car's display. The picture rises out of the night and sinks back into it. */
+.car{position:relative;z-index:1;max-width:100rem;margin:clamp(-2rem,-2vw,0rem) auto 0;text-align:center;overflow:hidden}
+.car img{width:100%;-webkit-mask:linear-gradient(transparent,#000 22%,#000 90%,transparent);mask:linear-gradient(transparent,#000 22%,#000 90%,transparent)}
+.car figcaption{color:var(--light);padding:.4rem 1.25rem 0}
+
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(2.5rem,7vw,7rem)}
 .two.flip>:first-child{order:2}
 .shot{position:relative;width:min(100%,24rem);margin-inline:auto}
@@ -94,7 +99,11 @@ h2{font:400 clamp(2.1rem,4.6vw,3.6rem)/var(--lead) var(--display);color:var(--li
 .arrive p{color:var(--ink);max-width:30rem}
 .arrive nav{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:2.2rem;font-size:1rem}
 
+@media (min-width:100rem){
+  .car img{-webkit-mask:linear-gradient(transparent,#000 22%,#000 90%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(transparent,#000 22%,#000 90%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+}
 @media (max-width:760px){
+  .car img{width:132%;max-width:none;margin-inline-start:-16%}
   .two{grid-template-columns:minmax(0,1fr)}
   .two.flip>:first-child{order:0}
   .shot{width:min(82%,20rem)}
